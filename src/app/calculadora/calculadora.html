@@ -1,0 +1,18 @@
+<div class="d-flex justify-content-center align-items-center flex-column">
+    <div class="w-50">
+        <div class="my-2">
+            <label for="numero1" class="form-label">Numero1: </label>
+            <input type="number" id="numero1" [(ngModel)]="numero1" class="form-control text-center ">
+        </div>
+        <div class="my-2">
+            <label for="numero2" class="form-label">Numero2: </label>
+            <input type="number" id="numero2" [(ngModel)]="numero2" class="form-control text-center ">
+        </div>
+        <div class="my-2">
+            <button (click)="sumar()" class="btn btn-primary form-control">Sumar</button>
+        </div>
+        <div class="my-2">
+            <p class="form-label">Resultado: {{suma()}}</p>
+        </div>
+    </div>
+</div>
