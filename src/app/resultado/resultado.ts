@@ -7,5 +7,5 @@ import { Component, Input } from '@angular/core';
   styleUrl: './resultado.css',
 })
 export class Resultado {
-  @Input({ required: true }) resultado!: number | null
+  @Input({ required: true }) resultado: number | null = null
 }
