@@ -2,7 +2,7 @@
     <div class="w-50">
         <app-formulario (suma)="recibirSuma($event)" />
         <div class="my-2">
-            <p class="form-label">Resultado: {{suma()}}</p>
+            <app-resultado [resultado]="suma()" />
         </div>
     </div>
 </div>
